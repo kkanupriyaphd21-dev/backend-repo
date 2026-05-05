@@ -9,3 +9,4 @@ public class C001 {
         SpringApplication.run(CoreApplication.class, args);
     }
 }
+
