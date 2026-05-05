@@ -6,3 +6,4 @@ import org.springframework.stereotype.Repository;
 @Repository
 public interface C004 extends JpaRepository<Entry, Long> {
 }
+
